@@ -1,0 +1,1 @@
+/home/mara/Dokumente/Kiro\ Projekte/discord-plugin/target/wasm32-wasip2/release/discord_plugin.wasm: /home/mara/Dokumente/Kiro\ Projekte/discord-plugin/src/ipc.rs /home/mara/Dokumente/Kiro\ Projekte/discord-plugin/src/lib.rs

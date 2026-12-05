@@ -1,0 +1,108 @@
+id          = "discord"
+name        = "Discord"
+version     = "1.2.0"
+contract    = "1.2"
+min_app     = "2.1.0"
+description = "Control Discord voice, audio devices and soundboard from your deck."
+icon          = "assets/icon.svg"
+symbolic_icon = "assets/symbolic.svg"
+color       = "#5865F2"
+categories  = ["voice", "communication"]
+background  = true
+
+[permissions]
+lan = true
+network = ["discord.com"]
+
+# ── Settings (shown in Plugins → Installed → Discord) ──────────────
+[[settings]]
+key   = "client_id"
+kind  = "text"
+label = "Client ID"
+
+[[settings]]
+key   = "client_secret"
+kind  = "secret"
+label = "Client Secret"
+
+# ── Actions ────────────────────────────────────────────────────────
+[[actions]]
+id   = "mute_toggle"
+name = "Mute Toggle"
+icon = "assets/actions/mute_toggle.svg"
+states = [
+  { when = { value = "{discord.muted}", is = ["true"] },     background = "#e01b24", color = "#ffffff" },
+  { when = { value = "{discord.muted}", is = ["unknown"] },  background = "#3d3846" },
+]
+
+[[actions]]
+id   = "deafen_toggle"
+name = "Deafen Toggle"
+icon = "assets/actions/deafen_toggle.svg"
+states = [
+  { when = { value = "{discord.deafened}", is = ["true"] },    background = "#e01b24", color = "#ffffff" },
+  { when = { value = "{discord.deafened}", is = ["unknown"] }, background = "#3d3846" },
+]
+
+[[actions]]
+id   = "set_input_device"
+name = "Set Input Device"
+icon = "assets/actions/set_input_device.svg"
+labels = [
+  { name = "Input", text = "{discord.input_device}" },
+]
+states = [
+  { when = { value = "{discord.muted}", is = ["true"] },     background = "#e01b24", color = "#ffffff" },
+  { when = { value = "{discord.muted}", is = ["unknown"] },  background = "#3d3846" },
+]
+params = [
+  { key = "device_id", kind = "item", picker = "input_devices", label = "Input Device" },
+]
+
+[[actions]]
+id   = "set_output_device"
+name = "Set Output Device"
+icon = "assets/actions/set_output_device.svg"
+labels = [
+  { name = "Output", text = "{discord.output_device}" },
+]
+params = [
+  { key = "device_id", kind = "item", picker = "output_devices", label = "Output Device" },
+]
+
+[[actions]]
+id   = "play_discord_sound"
+name = "Play Discord Sound"
+icon = "assets/actions/play_discord_sound.svg"
+labels = [
+  { name = "Channel", text = "{discord.voice_channel}" },
+]
+params = [
+  { key = "sound_id",        kind = "item", picker = "discord_sounds", label = "Sound"    },
+  { key = "source_guild_id", kind = "text",                            label = "Guild ID" },
+]
+
+[[actions]]
+id   = "play_local_sound"
+name = "Play Local Sound"
+icon = "assets/actions/play_local_sound.svg"
+params = [
+  { key = "file", kind = "text", label = "File Path (absolute)" },
+]
+
+# ── Pickers ────────────────────────────────────────────────────────
+[[pickers]]
+id    = "input_devices"
+label = "Input Device"
+style = "list"
+
+[[pickers]]
+id    = "output_devices"
+label = "Output Device"
+style = "list"
+
+[[pickers]]
+id     = "discord_sounds"
+label  = "Discord Sound"
+style  = "list"
+groups = true

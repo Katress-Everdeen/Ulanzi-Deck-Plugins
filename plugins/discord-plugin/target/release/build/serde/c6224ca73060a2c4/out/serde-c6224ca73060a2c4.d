@@ -1,0 +1,14 @@
+/home/mara/Dokumente/Kiro Projekte/discord-plugin/target/release/build/serde/c6224ca73060a2c4/out/serde-c6224ca73060a2c4.d: /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /home/mara/Dokumente/Kiro\ Projekte/discord-plugin/target/release/build/serde/482b9eea2cd2d46b/out/private.rs
+
+/home/mara/Dokumente/Kiro Projekte/discord-plugin/target/release/build/serde/c6224ca73060a2c4/out/libserde-c6224ca73060a2c4.rlib: /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /home/mara/Dokumente/Kiro\ Projekte/discord-plugin/target/release/build/serde/482b9eea2cd2d46b/out/private.rs
+
+/home/mara/Dokumente/Kiro Projekte/discord-plugin/target/release/build/serde/c6224ca73060a2c4/out/libserde-c6224ca73060a2c4.rmeta: /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /home/mara/Dokumente/Kiro\ Projekte/discord-plugin/target/release/build/serde/482b9eea2cd2d46b/out/private.rs
+
+/home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs:
+/home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs:
+/home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs:
+/home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs:
+/home/mara/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs:
+/home/mara/Dokumente/Kiro\ Projekte/discord-plugin/target/release/build/serde/482b9eea2cd2d46b/out/private.rs:
+
+# env-dep:OUT_DIR=/home/mara/Dokumente/Kiro Projekte/discord-plugin/target/release/build/serde/482b9eea2cd2d46b/out

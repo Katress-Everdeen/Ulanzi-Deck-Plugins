@@ -1,0 +1,8 @@
+# Ulanzi Deck plugin bundle manifest
+# This file is included in the .ulanziplugin ZIP archive.
+format = 1
+
+[plugin]
+id      = "discord"
+name    = "Discord"
+version = "1.0.0"
